@@ -160,6 +160,8 @@ NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=""
 # ローカルで起動する場合: stripe listen --forward-to localhost:3000/api/webhook
 STRIPE_WEBHOOK_SECRET=""
 
-
-
 ```
+
+https://mermaid.live/edit#pako:eNqNksFuwyAMhl8F-dxuC7vlXG3atbtNXDxwAlqAiEKlqeq7jzSJlGRL1hPC_vzbP_gC0iuCEmoTXwO2WjjGmPTWmsiMKpmAN2eiwWYICrgRnwGd1EzRmRrf9kWa5JdPcR6cKh36xBgs5loVYUyBHodzX8xVV9JT_Zc-xYplh22Kj9RfBiyFmu5pvjDHt83xbXN8fWz-y9z9Y_N_x35eilo0bqK4-rdHaghP-VUfnjoJ2EEuyMUq79alwwVETZYEdLSiClNzW6ZrRjFF__7tJJQxJNpB8KnWUFbYnPIttQojHQzWAe2ItOg-vLcDdP0Bj2Pw7Q
+
+[Gitにおけるブランチ戦略について調べてみた #git-flow - Qiita](https://qiita.com/trsn_si/items/cfecbf7dff20c64628ea)
